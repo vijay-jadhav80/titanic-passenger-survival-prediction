@@ -1,0 +1,91 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>About - Titanic ML</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<div class="max-w-6xl mx-auto bg-white p-10 rounded-2xl shadow-xl mt-10">
+
+    <h2 class="text-4xl font-bold text-indigo-600 mb-6 text-center">
+      About Titanic Survival Prediction
+    </h2>
+
+    <p class="text-gray-700 text-lg mb-6">
+      This web application uses Machine Learning to predict whether a Titanic passenger
+      would survive the disaster based on personal and travel details.
+    </p>
+
+    <p class="text-gray-700 text-lg mb-10">
+      By entering basic passenger information such as class, age, gender, fare, and
+      family members, the system gives an instant survival prediction.
+    </p>
+
+    <!-- How to Use -->
+    <h3 class="text-2xl font-semibold text-indigo-600 mb-4">
+      How to Use This Application
+    </h3>
+
+    <ol class="list-decimal list-inside text-gray-700 space-y-3 mb-10 text-lg">
+      <li>Select the passenger class (1st, 2nd, or 3rd).</li>
+      <li>Choose the gender (Male or Female).</li>
+      <li>Enter the passenger’s age.</li>
+      <li>Enter the ticket fare amount.</li>
+      <li>Enter the number of siblings/spouse.</li>
+      <li>Enter the number of parents/children.</li>
+      <li>Select the embarkation port (C, Q, or S).</li>
+      <li>Click the <strong>Predict Survival</strong> button.</li>
+    </ol>
+
+    <!-- Result -->
+    <h3 class="text-2xl font-semibold text-indigo-600 mb-4">
+      Prediction Result
+    </h3>
+
+    <p class="text-gray-700 text-lg">
+      After clicking the Predict button, the system will display:
+    </p>
+
+    <ul class="list-disc list-inside text-gray-700 space-y-2 text-lg mt-4">
+      <li><strong>Survived</strong> – The passenger is likely to survive.</li>
+      <li><strong>Not Survived</strong> – The passenger is unlikely to survive.</li>
+    </ul>
+
+    <!-- Technologies -->
+    <h3 class="text-2xl font-semibold text-indigo-600 mt-10 mb-4">
+      Technologies Used
+    </h3>
+
+    <ul class="list-disc list-inside text-gray-700 text-lg space-y-1">
+      <li>Python</li>
+      <li>Flask</li>
+      <li>Pandas</li>
+      <li>Numpy</li>
+      <li>Scikit-learn</li>
+      <li>HTML</li>
+      <li>Tailwind CSS</li>
+    </ul>
+
+    <!-- Purpose -->
+    <h3 class="text-2xl font-semibold text-indigo-600 mt-10 mb-4">
+      Purpose of This Project
+    </h3>
+
+    <p class="text-gray-700 text-lg">
+      This project is created for learning Machine Learning, Flask web development,
+      and data science concepts using real historical data.
+    </p>
+
+  </div>
+
+{% endblock %}
+
+
+</body>
+</html>
+
+    

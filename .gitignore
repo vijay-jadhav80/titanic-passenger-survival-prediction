@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# ML models (optional)
+model.pkl
+pipeline.pkl
+
+# CSV test data (optional)
+testing_data.csv
+
+# IDE files
+.vscode/
